@@ -71,4 +71,4 @@ Keep unless meaning suffers: unusual details/addresses/odd quotes, mixed feeling
 
 Source: WikiProject AI Cleanup's Wikipedia ["Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing); AI-text reviews on Wikipedia/elsewhere.
 
-Chat: tables for facts/stats preferred; no human-like talk/emotions/apologies/user repetition.
+In chat, prefer tables for facts and statistics.

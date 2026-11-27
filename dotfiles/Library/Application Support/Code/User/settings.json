@@ -24,13 +24,20 @@
   "editor.formatOnSave": true,
   "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces": false,
   "files.insertFinalNewline": true,
+  "files.exclude": {
+    "**/node_modules": true
+  },
+  "files.readonlyInclude": {
+    "**/pnpm-lock.yaml": true
+  },
   "editor.rulers": [88],
+  "editor.wordWrapColumn": 88,
   "explorer.confirmDelete": false,
   "files.associations": {
-    "*.css": "tailwindcss",
+    "*.css": "tailwindcss"
   },
   "[mdx]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode",
+    "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "git.confirmSync": false,
   "json.schemaDownload.trustedDomains": {
@@ -40,7 +47,7 @@
     "https://raw.githubusercontent.com": true,
     "https://schemastore.azurewebsites.net/": true,
     "https://spec.openapis.org/": true,
-    "https://www.schemastore.org/": true,
+    "https://www.schemastore.org/": true
   },
   "git.enableSmartCommit": true,
   "editor.fontSize": 14,
@@ -48,37 +55,37 @@
   "catppuccin.italicComments": false,
   "diffEditor.renderSideBySide": false,
   "[html]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode",
+    "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "editor.wordWrap": "bounded",
   "[astro]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode",
+    "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "git.autofetch": true,
   "[jsonc]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode",
+    "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "json.schemas": [
     {
       "fileMatch": ["*.jsonc"],
       "schema": {
-        "allowTrailingCommas": true,
-      },
-    },
+        "allowTrailingCommas": true
+      }
+    }
   ],
   "editor.mouseWheelScrollSensitivity": 0.25,
   "[typescriptreact]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode",
+    "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "security.promptForRemoteFileProtocolHandling": false,
   "[markdown]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode",
+    "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "[json]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode",
+    "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "[typescript]": {
-    "editor.defaultFormatter": "oxc.oxc-vscode",
+    "editor.defaultFormatter": "oxc.oxc-vscode"
   },
   "security.promptForLocalFileProtocolHandling": false,
   "diffEditor.hideUnchangedRegions.enabled": true,
@@ -92,6 +99,11 @@
     "mailto",
     "vscode",
     "vscode-insiders",
-    "packages/client/src/lib/config.ts",
+    "packages/client/src/lib/config.ts"
   ],
+  "workbench.panel.showLabels": false,
+  "[javascript]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "js/ts.updateImportsOnFileMove.enabled": "always"
 }

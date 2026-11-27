@@ -30,4 +30,6 @@ Verify lockfiles in CI, pin to the latest version after verifying its safe.
 - run: gh actions-lock --verify
 ```
 
-actionlint could be useful.
+Use `actionlint` to review it.
+
+Prefer `pnpm/setup` over `pnpm/action-setup` and `actions/setup-node`.
