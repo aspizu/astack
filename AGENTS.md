@@ -18,6 +18,8 @@ Do not commit or push unless explicitly asked to.
 
 Prefer working and exploring in parallel.
 
+When using `web__run` also use `mcp__exa__*`.
+
 # Conventions
 
 Avoid following conventional commits.
