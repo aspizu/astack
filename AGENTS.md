@@ -12,8 +12,6 @@ Avois using question tool calls.
 
 Clean up after yourself, don't leave thin wrappers, leftover cruft.
 
-Do not add new code comments or tests.
-
 Do not commit or push unless explicitly asked to.
 
 Prefer working and exploring in parallel.
