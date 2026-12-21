@@ -21,6 +21,7 @@ path_append() {
 [ ! -f "$HOME/.agents-secrets" ] || . "$HOME/.agents-secrets"
 
 export PNPM_HOME="$HOME/Library/pnpm"
+export BUN_INSTALL="$HOME/.bun"
 export ANDROID_HOME="$HOME/Library/Android/sdk"
 export ANDROID_SDK_ROOT="$ANDROID_HOME"
 
@@ -39,6 +40,7 @@ path_prepend "$HOME/go/bin"
 path_prepend "$HOME/.local/bin"
 path_prepend "$HOME/.local/bin/scripts"
 path_prepend "$ANDROID_HOME/platform-tools"
+path_append "$BUN_INSTALL/bin"
 path_append "$PNPM_HOME/bin"
 path_append "$HOME/.docker/bin"
 path_append "/opt/homebrew/bin"

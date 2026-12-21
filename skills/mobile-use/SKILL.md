@@ -23,5 +23,5 @@ options:
   -h, --help            show this help message and exit
 ```
 
-UPI Lite is available for payments; ask the user for explicit confirmation before hitting
-pay.
+UPI Lite is available for payments; ask the user for explicit confirmation before
+hitting pay.

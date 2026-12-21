@@ -8,8 +8,8 @@ Exclude factual and technical correctness from the review.
 Check for signs of AI-generated writing and identify the passages that exhibit them.
 Stylistic cues alone cannot establish authorship; report them as indications, not proof.
 
-Use headings that state the specific problem rather than name its category.
-Include both the old line and the suggested line for each finding.
+Use headings that state the specific problem rather than name its category. Include both
+the old line and the suggested line for each finding.
 
 ## Example output format
 
@@ -37,10 +37,12 @@ Include both the old line and the suggested line for each finding.
 
 **Old:**
 
-> In today's ever-evolving digital landscape, our tool plays a pivotal role in helping users export reports.
+> In today's ever-evolving digital landscape, our tool plays a pivotal role in helping
+> users export reports.
 
 **Suggestion:**
 
 > Our tool helps users export reports.
 
-Stacked stock phrases and inflated language suggest AI-style writing, though they do not establish authorship.
+Stacked stock phrases and inflated language suggest AI-style writing, though they do not
+establish authorship.

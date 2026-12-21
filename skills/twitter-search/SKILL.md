@@ -16,4 +16,3 @@ unavailable accounts. Output is JSON Lines; `--limit` may return more results th
 requested.
 
 If twscrape can't read a page fully, try browser-use.
-

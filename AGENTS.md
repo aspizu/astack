@@ -36,6 +36,7 @@ Avoid following conventional commits.
 
 CLI Tools:
 
-ast-grep, rg, fd, jq, yq, fzf, gh, parallel, pnpm, oxfmt, oxlint, uv, ruff, ty, oxipng, brew, actionlint, shellcheck, hyperfine
+ast-grep, rg, fd, jq, yq, fzf, gh, parallel, pnpm, oxfmt, oxlint, uv, ruff, ty, oxipng,
+brew, actionlint, shellcheck, hyperfine
 
 sudo does not require entering a password, it requires TouchID.

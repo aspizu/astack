@@ -23,6 +23,7 @@ setopt EXTENDED_HISTORY HIST_IGNORE_DUPS INC_APPEND_HISTORY
 
 # --- Completion --------------------------------------------------------------
 
+[ -s "/Users/aspizu/.bun/_bun" ] && source "/Users/aspizu/.bun/_bun"
 fpath=("$HOME/.docker/completions" "/opt/homebrew/share/zsh-completions" "/opt/homebrew/share/zsh/site-functions" $fpath)
 autoload -Uz compinit
 compinit

@@ -1,0 +1,5 @@
+{
+  "ignorePatterns": ["**/*", "!**/", "!**/*.md", "!**/*.markdown"],
+  "printWidth": 88,
+  "proseWrap": "always"
+}

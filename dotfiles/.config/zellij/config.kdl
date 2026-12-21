@@ -15,3 +15,15 @@ keybinds {
 theme "catppuccin-mocha"
 session_serialization false
 show_startup_tips false
+ui {
+    pane_frames {
+        rounded_corners true
+        hide_session_name true
+    }
+}
+mousebinds {
+    shared {
+        bind "ScrollUp" { Scroll 1; }
+        bind "ScrollDown" { Scroll 1; }
+    }
+}
