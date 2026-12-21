@@ -3,46 +3,68 @@ name: init-project
 description: Initialize or configure an existing project.
 ---
 
-Make sure the following items exist in the project:
+## Repository
 
-## Git repository
+Initialize Git if the project is not already a repository.
 
-gitignore files such as `.DS_Store` Create an initial commit after setting up the
-project. Do not add `.gitkeep` files
+Add system files such as `.DS_Store` to `.gitignore`.
 
-## A commit hook manager
+Do not add `.gitkeep` files.
 
-Lefthook with separate steps for each linter/typechecker. Typechecking at pre-push.
+For new repositories, create the initial commit after setup.
 
-## Formatter, Linter
+## Git hooks
 
-For typescript, use https://github.com/aspizu/factory, pin to latest commit hash.
+Use Lefthook.
 
-## Project
+Configure a separate step for each linter and type checker.
 
-For typescript, tsconfig, package.json with pnpm (don't pin pnpm version, use >=12.0.0
-with warn)
+Run type checks on `pre-push`.
 
-## Vite React projects
+## GitHub Actions
 
-Map `@/*` to `./src/*` in TypeScript's `compilerOptions.paths`. On Vite versions that
-support it, enable `resolve.tsconfigPaths` so Vite reads the same mapping. Otherwise
-configure a matching Vite alias. Use the alias in the entry point and verify it with
-type checking and a production build.
+Define all CI jobs in `.github/workflows/ci.yml`.
 
-Keep `src/main.tsx` as the entry point. Put the root `app.tsx` (lowercase) in `src/`,
-shared UI in `src/components/`, feature-specific code in `src/features/`, and shared
-utilities in `src/lib/`.
+Use separate jobs rather than a matrix.
 
-## Github Actions
+Upload build artifacts in the build job and download them in the deployment job.
 
-one ci.yml with separate jobs. do not use matrix. deploy using upload and download
-artifact
+## Security and telemetry
 
-## Security
+Enable package manager safeguards such as a minimum release age.
 
-enable security options for the package manager like minimum release age.
+Disable telemetry.
 
-## Disable telemetry and framework annoyances
+## TypeScript
 
-Disable astro toolbar
+Configure `tsconfig.json` and `package.json`.
+
+Use pnpm. Require `>=12.0.0` with `warn` enforcement instead of pinning a version.
+
+Use [factory](https://github.com/aspizu/factory) for formatting and linting. Pin it to
+the latest commit SHA.
+
+### React App
+
+Use Vite, shadcn/ui, Tailwind CSS, and `tw-animate-css`.
+
+Apply the shadcn/ui preset with `pnpm dlx shadcn@latest apply --preset b1D0dxqK`.
+
+| Path              | Purpose                             |
+| ----------------- | ----------------------------------- |
+| `src/main.tsx`    | Entry point                         |
+| `src/app.tsx`     | Root component (lowercase filename) |
+| `src/components/` | Shared UI                           |
+| `src/features/`   | Feature-specific code               |
+| `src/lib/`        | Shared utilities                    |
+
+Map `@/*` to `./src/*` in `compilerOptions.paths`.
+
+Enable `resolve.tsconfigPaths` if the installed Vite version supports it. Otherwise,
+configure a matching Vite alias.
+
+Use the alias in `src/main.tsx`.
+
+## Framework defaults
+
+Disable intrusive development features such as Astro’s development toolbar.
