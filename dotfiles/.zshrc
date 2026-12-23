@@ -13,6 +13,7 @@ alias ll='ls -l'
 alias la='ls -a'
 alias lla='ls -la'
 alias lt='ls --tree --level=2'
+alias ssh-homelab='ssh -t aspizu@homelab tmux new-session -A -s main'
 
 # --- History -----------------------------------------------------------------
 
