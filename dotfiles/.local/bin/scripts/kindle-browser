@@ -1,0 +1,10 @@
+#!/bin/bash
+
+target='app://com.lab126.browser'
+if (( $# > 1 )); then
+  echo 'Usage: kindle-browser [url]' >&2
+  exit 2
+fi
+[[ -n $1 ]] && target+="?view=$1"
+target=${target//\'/\'\\\'\'}
+exec ssh root@kindle "lipc-set-prop com.lab126.appmgrd start '$target'"
